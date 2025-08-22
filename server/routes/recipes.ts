@@ -1,5 +1,5 @@
 import express from 'express'
-import * as db from '../db/recipes.ts' // this uses your existing db logic
+import * as db from '../db/recipes.ts'
 
 const router = express.Router()
 
